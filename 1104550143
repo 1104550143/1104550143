@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Botão de Acessibilidade</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+
+    /* Posição fixa do botão */
+    #acessibilidade {
+      position: fixed;
+      bottom: 20px;
+      right: 20px;
+    }
+
+    #botao-acessibilidade {
+      background-color: #007bff;
+      color: white;
+      border: none;
+      padding: 12px 20px;
+      border-radius: 8px;
+      cursor: pointer;
+      font-size: 16px;
+    }
+
+    .opcoes-acessibilidade {
+      display: none;
+      position: absolute;
+      bottom: 50px;
+      right: 0;
+      background: white;
+      border: 1px solid #ccc;
+      border-radius: 6px;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.2);
+    }
+
+    .opcoes-acessibilidade button {
+      display: block;
+      width: 100%;
+      padding: 8px;
+      border: none;
+      background: none;
+      cursor: pointer;
+    }
+
+    .opcoes-acessibilidade button:hover {
+      background-color: #f0f0f0;
+    }
+
+    /* Exibir opções ao passar o mouse */
+    #acessibilidade:hover .opcoes-acessibilidade {
+      display: block;
+    }
+  </style>
+</head>
+<body>
+  <div id="acessibilidade">
+    <button id="botao-acessibilidade">Acessibilidade</button>
+    <div class="opcoes-acessibilidade">
+      <button>Aumentar Fonte</button>
+      <button>Diminuir Fonte</button>
+      <button>Alto Contraste</button>
+    </div>
+  </div>
+</body>
+</html>
